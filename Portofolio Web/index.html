@@ -1,0 +1,826 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Portofolio profesional Najmi Azalia Ubaedilah — mikrobiologi pengujian, analis laboratorium, dan quality control.">
+<meta name="theme-color" content="#f2f4f1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23145b4d'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23ffffff' text-anchor='middle'%3EN%3C/text%3E%3C/svg%3E">
+<title>Portofolio Najmi Azalia</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Portofolio profesional Najmi Azalia Ubaedilah, lulusan Biologi cumlaude yang berfokus pada mikrobiologi pengujian, analis laboratorium, dan quality control. Halaman ini memuat profil, keahlian laboratorium, pengalaman kerja dan riset, publikasi, penghargaan, serta sertifikasi mutu seperti ISO/IEC 17025 dan GMP/CPPOB. Bergaya dokumen laboratorium yang formal dan mudah dibaca.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  /* Direction: a controlled laboratory dossier — cool paper, ink, one culture-green accent, hairline rails and mono record labels. */
+
+  :root {
+    --bg: #f2f4f1;
+    --surface: #ffffff;
+    --ink: #14201c;
+    --muted: #58655f;
+    --line: #cbd3cd;
+    --line-strong: #9fada7;
+    --accent: #145b4d;
+    --accent-ink: #0c3d34;
+    --accent-soft: #e1eee8;
+    --paper: #eef1ec;
+    --font-display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+    --font-body: "Public Sans", "Segoe UI", Arial, sans-serif;
+    --font-mono: "IBM Plex Mono", "Consolas", monospace;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0d1412;
+      --surface: #111b17;
+      --ink: #e9eee9;
+      --muted: #96a49e;
+      --line: #2a3833;
+      --line-strong: #4a5b54;
+      --accent: #79b7a3;
+      --accent-ink: #b7dccd;
+      --accent-soft: #182720;
+      --paper: #0f1714;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0d1412;
+    --surface: #111b17;
+    --ink: #e9eee9;
+    --muted: #96a49e;
+    --line: #2a3833;
+    --line-strong: #4a5b54;
+    --accent: #79b7a3;
+    --accent-ink: #b7dccd;
+    --accent-soft: #182720;
+    --paper: #0f1714;
+    color-scheme: dark;
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    padding-left: max(20px, env(safe-area-inset-left, 0px));
+    padding-right: max(20px, env(safe-area-inset-right, 0px));
+    padding-block: 0 72px;
+  }
+  @media (min-width: 760px) {
+    body { padding-left: max(34px, env(safe-area-inset-left, 0px)); padding-right: max(34px, env(safe-area-inset-right, 0px)); }
+  }
+  .wrap { max-width: 1120px; margin-inline: auto; }
+  a { color: inherit; }
+  .skip {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--accent); color: #fff; padding: 10px 16px; z-index: 99;
+  }
+  .skip:focus { left: 16px; top: 16px; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  ::selection { background: var(--accent-soft); color: var(--ink); }
+
+  /* Masthead */
+  .masthead { padding-block: 22px 16px; }
+  .masthead-row {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 20px; border-bottom: 1px solid var(--line); padding-bottom: 14px;
+  }
+  .doc-code {
+    font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--muted); white-space: nowrap;
+  }
+  .doc-code b { color: var(--accent); font-weight: 500; }
+  .site-nav { display: none; gap: 14px; }
+  @media (min-width: 780px) { .nav-desktop { display: flex; gap: 26px; align-items: center; } }
+  .nav-desktop a {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: .1em;
+    text-transform: uppercase; color: var(--muted); text-decoration: none;
+    padding-block: 4px;
+  }
+  .nav-desktop a:hover { color: var(--accent); }
+  .nav-cv {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em;
+    text-transform: uppercase; color: var(--accent-ink); border: 1px solid var(--line-strong);
+    padding: 7px 12px; text-decoration: none; white-space: nowrap; background: var(--surface);
+  }
+  .nav-cv:hover { border-color: var(--accent); }
+
+  /* Hero */
+  .hero { padding-block: 54px 0; }
+  .hero-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, .8fr); gap: 54px; align-items: start; }
+  .eyebrow {
+    font-family: var(--font-mono); font-size: 11px; letter-spacing: .16em;
+    text-transform: uppercase; color: var(--accent); margin: 0 0 24px;
+    display: flex; align-items: center; gap: 10px;
+  }
+  .eyebrow::before { content: none; }
+  .eyebrow .tick { width: 26px; height: 1px; background: var(--accent); display: inline-block; }
+  h1 {
+    font-family: var(--font-display); font-weight: 600; font-size: clamp(44px, 6.3vw, 78px);
+    line-height: .98; letter-spacing: -.025em; margin: 0; text-wrap: balance; color: var(--ink);
+  }
+  h1 .suffix { font-family: var(--font-mono); font-weight: 400; font-size: .22em; letter-spacing: .04em; color: var(--muted); white-space: nowrap; }
+  .role-line {
+    margin: 26px 0 0; font-family: var(--font-display); font-weight: 500;
+    font-size: clamp(17px, 1.9vw, 21px); line-height: 1.4; color: var(--accent-ink); max-width: 34ch;
+  }
+  .lede { margin: 18px 0 0; max-width: 62ch; color: var(--ink); font-size: 16px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; align-items: center; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px; text-decoration: none;
+    font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .08em; text-transform: uppercase;
+    color: #fff; background: var(--accent); border: 1px solid var(--accent); padding: 11px 16px;
+    transition: background .15s ease, color .15s ease, border-color .15s ease;
+  }
+  .btn:hover { background: var(--accent-ink); border-color: var(--accent-ink); }
+  .btn.ghost { background: transparent; color: var(--accent-ink); border-color: var(--line-strong); }
+  .btn.ghost:hover { border-color: var(--accent); background: var(--accent-soft); color: var(--accent-ink); }
+  .availability {
+    margin-top: 22px; font-size: 13.5px; color: var(--muted); max-width: 60ch;
+    border-left: 2px solid var(--accent); padding-left: 12px;
+  }
+  .availability strong { color: var(--ink); font-weight: 600; }
+
+  /* Identifier card */
+  .id-card { border-top: 2px solid var(--ink); border-bottom: 1px solid var(--line); padding-block: 16px 18px; margin-top: 10px; }
+  .id-card .card-label {
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--muted); margin: 0 0 12px; display: flex; justify-content: space-between;
+  }
+  .id-card .card-label span:last-child { color: var(--accent); }
+  .portrait {
+    display: block; width: 152px; height: 190px; aspect-ratio: 4 / 5; object-fit: cover;
+    margin: 0 0 18px; border: 1px solid var(--line); background: var(--paper);
+    filter: saturate(.92);
+  }
+  .id-list { display: grid; gap: 10px; margin: 0; }
+  .id-row { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; align-items: baseline; }
+  .id-row dt { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  .id-row dd { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink); }
+  .id-row dd b { font-weight: 600; }
+  .card-foot { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 9px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; color: var(--muted); text-transform: uppercase; }
+
+  /* Evidence ledger */
+  .ledger { margin-top: 48px; border-top: 1px solid var(--line-strong); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .fact { padding: 18px 20px 18px 0; border-left: 1px solid var(--line); min-width: 0; }
+  .fact:first-child { border-left: 0; padding-left: 0; }
+  .fact .num {
+    font-family: var(--font-display); font-weight: 500; font-size: 30px; line-height: 1;
+    letter-spacing: -.02em; color: var(--accent-ink); display: block; font-variant-numeric: tabular-nums;
+  }
+  .fact .num small { font-size: .46em; letter-spacing: 0; color: var(--muted); font-family: var(--font-mono); margin-left: 3px; }
+  .fact .cap { display: block; margin-top: 7px; font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); line-height: 1.5; }
+
+  /* Sections */
+  .section { margin-top: 92px; display: grid; grid-template-columns: 138px minmax(0, 1fr); gap: 34px; align-items: start; }
+  .rail { min-width: 0; }
+  .rail::before { content: ""; display: block; width: 28px; height: 2px; background: var(--accent); margin-bottom: 11px; }
+  .rail-label { display: block; font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+  .rail-sub { display: block; margin-top: 5px; font-family: var(--font-mono); font-size: 9px; letter-spacing: .06em; color: var(--muted); }
+  .sec-content { min-width: 0; }
+  h2 {
+    font-family: var(--font-display); font-size: clamp(25px, 51vw, 34px); line-height: 1.12; letter-spacing: -.015em;
+    margin: 0 0 20px; font-weight: 600; text-wrap: balance; max-width: 22ch;
+  }
+  .section-intro { margin: 0 0 30px; max-width: 64ch; color: var(--ink); font-size: 16px; }
+  .section-intro .muted { color: var(--muted); }
+
+  /* Profile */
+  .profile-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 280px); gap: 38px; align-items: start; }
+  .profile-copy p { margin: 0 0 16px; max-width: 66ch; }
+  .role-fits { margin: 0; padding: 0; list-style: none; border-top: 2px solid var(--ink); }
+  .role-fits li { padding: 10px 0 10px; border-bottom: 1px solid var(--line); font-size: 13.5px; display: flex; gap: 9px; align-items: baseline; }
+  .role-fits li span { font-family: var(--font-mono); font-size: 9px; color: var(--accent); letter-spacing: .08em; }
+  .role-fits-title { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 0; padding: 9px 0; border-bottom: 1px solid var(--line); }
+
+  /* Skills */
+  .skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line-strong); }
+  .skill { padding: 20px 24px 18px 0; border-left: 1px solid var(--line); min-width: 0; }
+  .skill:first-child { border-left: 0; padding-left: 0; }
+  .skill h3 { font-family: var(--font-display); font-size: 16px; font-weight: 600; margin: 0 0 12px; line-height: 1.3; }
+  .skill ul { margin: 0; padding: 0; list-style: none; }
+  .skill li { font-size: 13.5px; line-height: 1.55; margin: 0 0 10px; padding-left: 12px; border-left: 1px solid var(--line); }
+  .skill li b { font-weight: 600; }
+  .skill-note { margin-top: 22px; font-size: 12.5px; color: var(--muted); }
+
+  /* Experience */
+  .entries { border-top: 1px solid var(--line-strong); }
+  .entry { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 26px; padding: 20px 0 22px; border-bottom: 1px solid var(--line); }
+  .entry-date { font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; color: var(--muted); text-transform: uppercase; line-height: 1.6; }
+  .entry-body { min-width: 0; }
+  .entry h3 { font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.25; margin: 0 0 3px; letter-spacing: -.01em; }
+  .entry h3 em { font-style: normal; color: var(--accent); }
+  .org { margin: 0 0 10px; font-size: 13.5px; color: var(--muted); }
+  .metrics { font-family: var(--font-mono); font-size: 10px; letter-spacing: .05em; color: var(--accent); margin: 0 0 12px; line-height: 1.7; }
+  .entry ul { margin: 0; padding: 0; list-style: none; }
+  .entry li { margin: 0 0 8px; padding-left: 14px; position: relative; font-size: 14.5px; line-height: 1.58; }
+  .entry li::before { content: ""; position: absolute; left: 0; top: .58em; width: 6px; height: 1px; background: var(--accent); }
+  .entry li b { font-weight: 600; }
+
+  /* Research */
+  .thesis { background: var(--surface); border: 1px solid var(--line); padding: 26px 28px; margin-bottom: 26px; }
+  .thesis-head { display: flex; flex-wrap: wrap; gap: 8px 22px; align-items: baseline; justify-content: space-between; margin-bottom: 8px; }
+  .thesis-head .kicker { font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+  .thesis-head .year { font-family: var(--font-mono); font-size: 10px; color: var(--muted); }
+  .thesis h3 { font-family: var(--font-display); font-size: 23px; line-height: 1.22; font-weight: 600; margin: 0 0 12px; max-width: 42ch; }
+  .thesis p { margin: 0 0 18px; font-size: 14.5px; max-width: 70ch; }
+  .flow { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 0 0 18px; }
+  .step { padding: 12px 12px 12px 0; border-left: 1px solid var(--line); min-width: 0; }
+  .step:first-child { border-left: 0; padding-left: 0; }
+  .step .step-num { display: block; font-family: var(--font-mono); font-size: 9px; color: var(--accent); letter-spacing: .1em; margin-bottom: 5px; }
+  .step .step-val { display: block; font-family: var(--font-display); font-size: 18px; font-weight: 600; line-height: 1.2; }
+  .step .step-cap { display: block; font-size: 11px; color: var(--muted); line-height: 1.45; margin-top: 3px; }
+  .methods { display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: var(--font-mono); font-size: 10px; font-weight: 500; letter-spacing: .04em; color: var(--accent-ink); background: transparent; border: 1px solid var(--accent); padding: 2px 8px; }
+  .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--line-strong); }
+  .project { padding: 18px 20px 16px 0; border-left: 1px solid var(--line); min-width: 0; }
+  .project:first-child { border-left: 0; padding-left: 0; }
+  .project .p-date { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); }
+  .project h4 { font-family: var(--font-display); font-size: 14.5px; font-weight: 600; line-height: 1.3; margin: 5px 0; }
+  .project p { font-size: 12.8px; line-height: 1.5; margin: 0; color: var(--muted); }
+
+  /* Publications and award */
+  .award { border-left: 3px solid var(--accent); padding: 4px 0 4px 18px; margin: 34px 0 30px; }
+  .award .a-label { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); margin: 0 0 6px; }
+  .award h3 { font-family: var(--font-display); font-size: 18px; font-weight: 600; line-height: 1.3; margin: 0 0 4px; }
+  .award p { margin: 0; font-size: 13px; color: var(--muted); }
+  .pub-list { border-top: 1px solid var(--line-strong); }
+  .pub-item { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 16px; padding: 13px 0; border-bottom: 1px solid var(--line); }
+  .pub-year { font-family: var(--font-mono); font-size: 10px; color: var(--accent); }
+  .pub-body { min-width: 0; font-size: 13.5px; line-height: 1.55; }
+  .pub-body .venue { color: var(--muted); }
+  .doi { font-family: var(--font-mono); font-size: 10px; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+  .doi:hover { border-color: var(--accent); }
+  .pub-note { margin-top: 12px; font-size: 12px; color: var(--muted); }
+
+  /* Credentials */
+  .cred-group { border-top: 1px solid var(--line-strong); margin-top: 0; }
+  .cred-group-title { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); padding: 10px 0; }
+  .cred-row { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr) 118px; gap: 18px; padding: 9px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+  .cred-name { font-size: 14px; line-height: 1.45; font-weight: 500; min-width: 0; }
+  .cred-name small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; margin-top: 1px; }
+  .cred-issuer { font-size: 12.5px; color: var(--muted); min-width: 0; }
+  .cred-year { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .05em; color: var(--muted); text-align: right; }
+  .cred-year b { color: var(--accent); font-weight: 500; }
+  .cred-note { margin-top: 16px; font-size: 12.5px; color: var(--muted); }
+
+  /* Certificate previews */
+  .doc-preview { margin-top: 28px; }
+  .doc-preview-head {
+    display: flex; justify-content: space-between; align-items: baseline; gap: 14px;
+    padding: 10px 0; border-top: 1px solid var(--line-strong);
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--accent);
+  }
+  .doc-preview-head span:last-child { color: var(--muted); }
+  .doc-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+  .doc-card {
+    display: block; min-width: 0; text-align: left; cursor: pointer;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    padding: 8px 8px 9px; transition: border-color .15s ease, background .15s ease;
+  }
+  .doc-card:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .doc-card img {
+    display: block; width: 100%; height: 142px; object-fit: cover; object-position: top center;
+    background: #fff; border-bottom: 1px solid var(--line);
+  }
+  .doc-name { display: block; font-family: var(--font-display); font-size: 11.5px; font-weight: 600; line-height: 1.35; margin-top: 7px; }
+  .doc-meta { display: block; font-family: var(--font-mono); font-size: 9px; color: var(--muted); line-height: 1.5; margin-top: 2px; }
+  .doc-note { margin-top: 12px; font-size: 11.5px; color: var(--muted); }
+
+  .doc-dialog {
+    width: min(860px, 92vw); max-height: 90vh; padding: 0; margin: auto;
+    border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, .2);
+  }
+  .doc-dialog::backdrop { background: rgba(8, 14, 12, .58); }
+  .doc-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 11px 16px; border-bottom: 1px solid var(--line); }
+  .doc-bar p { margin: 0; font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  .doc-close {
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+    background: transparent; color: var(--accent-ink); border: 1px solid var(--line-strong);
+    padding: 6px 10px; cursor: pointer;
+  }
+  .doc-close:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .doc-dialog img { display: block; width: 100%; max-height: 68vh; object-fit: contain; background: #fff; }
+  .doc-dialog-cap { margin: 0; padding: 11px 16px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); }
+
+  /* Organizations */
+  .orgs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; }
+  .org-card { border-top: 2px solid var(--ink); padding-top: 12px; min-width: 0; }
+  .org-card .when { font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
+  .org-card h3 { font-family: var(--font-display); font-size: 17px; font-weight: 600; line-height: 1.3; margin: 4px 0 8px; }
+  .org-card p { font-size: 13.3px; line-height: 1.55; margin: 0; color: var(--muted); }
+
+  /* Contact */
+  .contact-block { margin-top: 96px; border-top: 3px solid var(--ink); padding-top: 24px; display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); gap: 44px; }
+  .contact-head { font-family: var(--font-mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  .email-line { font-family: var(--font-display); font-size: clamp(22px, 3.6vw, 33px); font-weight: 600; letter-spacing: -.015em; line-height: 1.25; margin: 0; }
+  .email-line a { text-decoration: none; border-bottom: 1px solid var(--line-strong); }
+  .email-line a:hover { border-color: var(--accent); }
+  .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 20px; }
+  .phone { font-family: var(--font-mono); font-size: 12px; color: var(--muted); margin-top: 14px; }
+  .copy-btn {
+    font-family: var(--font-mono); font-size: 10px; letter-spacing: .08em; text-transform: uppercase;
+    background: transparent; color: var(--accent-ink); border: 1px solid var(--line-strong);
+    padding: 8px 11px; cursor: pointer;
+  }
+  .copy-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .contact-side { border-left: 1px solid var(--line); padding-left: 24px; }
+  .contact-side p { font-size: 12.5px; color: var(--muted); margin: 0 0 14px; line-height: 1.6; }
+  .contact-side .btn { width: 100%; justify-content: center; }
+  .foot {
+    grid-column: 1 / -1;
+    margin-top: 34px; padding-top: 12px; border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap;
+    font-family: var(--font-mono); font-size: 9.5px; letter-spacing: .06em; color: var(--muted); text-transform: uppercase;
+  }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 34px; }
+    .ledger { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .fact:nth-child(3) { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); }
+    .fact:nth-child(4) { border-top: 1px solid var(--line); }
+    .section { grid-template-columns: 96px minmax(0, 1fr); gap: 24px; }
+    .profile-grid { grid-template-columns: 1fr; gap: 26px; }
+    .skills { grid-template-columns: 1fr; }
+    .skill { border-left: 0; padding-left: 0; border-bottom: 1px solid var(--line); padding-block: 16px; }
+    .projects { grid-template-columns: 1fr; }
+    .project { border-left: 0; padding-left: 0; border-bottom: 1px solid var(--line); }
+    .orgs { grid-template-columns: 1fr; gap: 30px; }
+    .contact-block { grid-template-columns: 1fr; gap: 26px; }
+    .contact-side { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-top: 20px; }
+  }
+  @media (max-width: 640px) {
+    body { font-size: 15px; }
+    .hero { padding-block: 34px 0; }
+    h1 { font-size: clamp(38px, 12vw, 54px); }
+    .masthead-row { flex-wrap: wrap; }
+    .nav-desktop { display: none; }
+    .nav-cv { margin-left: auto; }
+    .section { grid-template-columns: 1fr; gap: 8px; margin-top: 68px; }
+    .rail { display: flex; align-items: baseline; gap: 10px; }
+    .rail::before { width: 18px; height: 2px; margin: 0; }
+    .rail-label { font-size: 9.5px; }
+    .rail-sub { display: none; }
+    .ledger { margin-top: 34px; }
+    .fact { padding: 14px 12px 14px 0; }
+    .fact .num { font-size: 25px; }
+    .entry { grid-template-columns: 1fr; gap: 4px; padding-block: 18px; }
+    .entry-date { margin-bottom: 2px; }
+    .flow { grid-template-columns: 1fr; }
+    .step { border-left: 0; padding-left: 0; border-top: 1px solid var(--line); padding-block: 11px; display: block; }
+    .step:first-child { border-top: 0; }
+    .step .step-num { display: block; margin: 0 0 3px; }
+    .step .step-val { display: block; font-size: 15px; }
+    .step .step-cap { display: block; margin-top: 2px; max-width: 40ch; }
+    .cred-row { grid-template-columns: 1fr; gap: 1px 0; padding-block: 11px; }
+    .cred-year { text-align: left; }
+    .doc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .doc-card img { height: 124px; }
+    .pub-item { grid-template-columns: 42px minmax(0, 1fr); }
+    .email-line { font-size: clamp(22px, 7vw, 30px); }
+    .foot { flex-direction: column; gap: 6px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    * { transition: none !important; animation: none !important; }
+  }
+  @media print {
+    body { background: #fff; color: #111; }
+    .masthead, .hero-actions, .contact-links, .copy-btn { display: none; }
+    a { color: #111; }
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#konten">Lewati ke konten</a>
+
+<div class="wrap" id="top">
+  <header class="masthead">
+    <div class="masthead-row">
+      <div class="doc-code"><b>NAU</b> · Portofolio profesional · 2026</div>
+      <nav class="nav-desktop" aria-label="Navigasi bagian">
+        <a href="#profil">Profil</a>
+        <a href="#keahlian">Keahlian</a>
+        <a href="#pengalaman">Pengalaman</a>
+        <a href="#riset">Riset</a>
+        <a href="#kredensial">Kredensial</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+      <a class="nav-cv" href="assets/CV_Najmi_Azalia_Ubaedilah.pdf">Unduh CV</a>
+    </div>
+  </header>
+
+  <main id="konten">
+    <section class="hero" aria-labelledby="nama">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow"><span class="tick" aria-hidden="true"></span>Bandung, Indonesia · Lulusan 2026</p>
+          <h1 id="nama">Najmi Azalia Ubaedilah<span class="suffix">, S.Si.</span></h1>
+          <p class="role-line">Mikrobiologi pengujian &amp; pengendalian mutu laboratorium.</p>
+          <p class="lede">Saya bekerja dengan kultur mikroba, data pengujian, dan prosedur mutu — dari preparasi media dan teknik aseptis hingga dokumentasi hasil yang dapat ditelusuri. Lulusan Biologi cumlaude dengan pengalaman di laboratorium mikrobiologi, kultur sel, dan biologi molekuler.</p>
+          <div class="hero-actions">
+            <a class="btn" href="assets/CV_Najmi_Azalia_Ubaedilah.pdf">Unduh CV · PDF</a>
+            <a class="btn ghost" href="https://www.linkedin.com/in/najmiazaliaubaedilah" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <p class="availability"><strong>Terbuka untuk posisi</strong> QC Microbiology, Analis Laboratorium, dan QA/QC di industri farmasi, pangan, kesehatan hewan, serta bioteknologi.</p>
+        </div>
+
+        <aside class="id-card" aria-label="Ringkasan profil">
+          <p class="card-label"><span>Ringkasan</span><span>ID · 2026</span></p>
+          <img class="portrait" src="assets/najmi.jpg" alt="Foto Najmi Azalia Ubaedilah" width="152" height="190">
+          <dl class="id-list">
+            <div class="id-row"><dt>Domisili</dt><dd>Bandung, Jawa Barat</dd></div>
+            <div class="id-row"><dt>Pendidikan</dt><dd>S1 Biologi · UIN Sunan Gunung Djati Bandung</dd></div>
+            <div class="id-row"><dt>IPK</dt><dd><b>3,83</b> / 4,00 · Cumlaude</dd></div>
+            <div class="id-row"><dt>Fokus</dt><dd>QC Mikrobiologi · QA · R&amp;D</dd></div>
+            <div class="id-row"><dt>Metode</dt><dd>Mikrobiologi, molekuler, kultur sel</dd></div>
+            <div class="id-row"><dt>Standar</dt><dd>ISO/IEC 17025 · GMP/CPPOB</dd></div>
+          </dl>
+          <p class="card-foot">Profil dan dokumen diperbarui Desember 2026</p>
+        </aside>
+      </div>
+
+      <div class="ledger" aria-label="Ringkasan bukti">
+        <div class="fact"><span class="num">3,83<small>/4,00</small></span><span class="cap">IPK · Cumlaude</span></div>
+        <div class="fact"><span class="num">41</span><span class="cap">Isolat bakteri · skripsi</span></div>
+        <div class="fact"><span class="num">5</span><span class="cap">Publikasi &amp; prosiding</span></div>
+        <div class="fact"><span class="num">1</span><span class="cap">Juara 1 call for paper nasional</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="profil" aria-labelledby="profil-title">
+      <div class="rail">
+        <span class="rail-label">Profil</span>
+        <span class="rail-sub">Tentang saya</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="profil-title">Laboratorium sebagai tempat kerja, bukan hanya mata kuliah.</h2>
+        <div class="profile-grid">
+          <div class="profile-copy">
+            <p>Saya menyelesaikan studi Biologi di UIN Sunan Gunung Djati Bandung dengan IPK 3,83 (cumlaude). Skripsi saya membahas bakteri endofit pelepah kelapa sawit sebagai kandidat pupuk hayati: mengisolasi 41 isolat, menyaring 24 isolat nonpatogenik, menguji potensi pelarutan fosfat, fiksasi nitrogen, dan produksi IAA, lalu menguji aktivitas antifunginya terhadap dua jamur patogen.</p>
+            <p>Kebiasaan kerja yang saya bawa: teknik aseptis yang konsisten, pencatatan yang rapi, dan cara membaca data pengujian sebelum menarik kesimpulan. Saya memahami bahwa hasil laboratorium harus dapat ditelusuri — dari sampel dan media hingga laporan. Saya ingin mengembangkan kemampuan ini di lingkungan QC/QA yang bekerja dengan ISO/IEC 17025 dan CPOB.</p>
+          </div>
+          <div>
+            <p class="role-fits-title">Fokus peran</p>
+            <ul class="role-fits">
+              <li><span>01</span>QC Microbiology</li>
+              <li><span>02</span>Analis Laboratorium</li>
+              <li><span>03</span>QA/QC Pangan &amp; Farmasi</li>
+              <li><span>04</span>R&amp;D Mikrobiologi</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="keahlian" aria-labelledby="keahlian-title">
+      <div class="rail">
+        <span class="rail-label">Keahlian</span>
+        <span class="rail-sub">Kapabilitas teknis</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="keahlian-title">Metode yang sudah dipraktikkan langsung.</h2>
+        <p class="section-intro">Bukan daftar mata kuliah. Setiap kemampuan di bawah ini digunakan dalam praktikum, asistensi, magang, atau penelitian skripsi.</p>
+        <div class="skills">
+          <div class="skill">
+            <h3>Pengujian mikrobiologi</h3>
+            <ul>
+              <li>Isolasi, inokulasi, pemurnian, subkultur, dan pemeliharaan kultur bakteri serta jamur.</li>
+              <li>Total Plate Count (TPC), serial dilution, spread plate, pour plate, dan four-quadrant streak.</li>
+              <li>Pewarnaan Gram dan karakterisasi biokimia: katalase, motilitas, indol, O/F.</li>
+              <li>Pemeriksaan sterilitas sampel, media, dan peralatan; monitoring area LAF/BSC.</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Molekuler &amp; kultur sel</h3>
+            <ul>
+              <li>Ekstraksi DNA/RNA; PCR, qPCR, dan RT-qPCR; elektroforesis; kuantifikasi asam nukleat.</li>
+              <li>Kultur sel mamalia Vero, COLO, dan MDA: thawing, passaging, seeding, freezing, serta pemantauan konfluensi.</li>
+              <li>Uji fungsional: growth curve, phosphate solubilization, nitrogen fixation, IAA (Salkowski), dan antifungal dual culture.</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <h3>Mutu, instrumen &amp; data</h3>
+            <ul>
+              <li>Pemahaman penerapan ISO/IEC 17025:2017, GMP/CPPOB, ISO 45001, dan ISO 31000.</li>
+              <li>Autoklaf, BSC/LAF, colony counter, haemocytometer, spektrofotometer UV-Vis, Qubit, sistem qPCR, dan GelDoc.</li>
+              <li>Microsoft Office, SPSS, R/RStudio, NCBI BLAST, dan MEGA.</li>
+            </ul>
+          </div>
+        </div>
+        <p class="skill-note">Rincian metode, instrumen, dan publikasi lengkap tersedia pada CV.</p>
+      </div>
+    </section>
+
+    <section class="section" id="pengalaman" aria-labelledby="pengalaman-title">
+      <div class="rail">
+        <span class="rail-label">Pengalaman</span>
+        <span class="rail-sub">Kerja &amp; asistensi</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="pengalaman-title">Tiga lingkungan kerja yang berbeda.</h2>
+        <div class="entries">
+          <article class="entry">
+            <div class="entry-date">Jan – Feb 2025<br>Magang</div>
+            <div class="entry-body">
+              <h3>Research Intern — Laboratorium Kultur Sel</h3>
+              <p class="org">PAMITRAN-UP · Fakultas Kedokteran, Universitas Padjadjaran</p>
+              <p class="metrics">3 lini sel · 24 sampel RNA · 1 laporan magang</p>
+              <ul>
+                <li>Melaksanakan kultur sel mamalia aseptis pada lini <b>Vero, COLO, dan MDA</b>: preparasi media, thawing, passaging, media replacement, seeding, dan freezing.</li>
+                <li>Mengekstraksi RNA dari <b>24 sampel nyamuk</b>, melakukan kuantifikasi dengan Qubit Fluorometer dan microplate spectrophotometer, lalu menjalankan qPCR dengan supervisi.</li>
+                <li>Menyusun laporan tentang observasi pertumbuhan dan deteksi kontaminasi sel Vero selama kultur in vitro.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry">
+            <div class="entry-date">Sep – Des 2024<br>Asisten</div>
+            <div class="entry-body">
+              <h3>Asisten Laboratorium — Fisiologi Hewan</h3>
+              <p class="org">Program Studi Biologi, UIN Sunan Gunung Djati Bandung</p>
+              <p class="metrics">6 topik praktikum · ±40 mahasiswa · ±40 laporan</p>
+              <ul>
+                <li>Menyiapkan instrumen, reagen, dan sampel untuk enam topik praktikum, serta memastikan kesiapan area kerja sesuai prosedur.</li>
+                <li>Membimbing ±40 mahasiswa dalam handling hewan uji, pengoperasian instrumen, pencatatan hasil, dan penyusunan laporan; mengevaluasi laporan sesuai rubrik.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="entry">
+            <div class="entry-date">Mar – Jun 2024<br>Asisten</div>
+            <div class="entry-body">
+              <h3>Asisten Laboratorium — Struktur Tumbuhan</h3>
+              <p class="org">Program Studi Biologi, UIN Sunan Gunung Djati Bandung</p>
+              <p class="metrics">±80 mahasiswa · ±40 laporan</p>
+              <ul>
+                <li>Menyiapkan peralatan, reagen, media, dan spesimen tumbuhan; menjaga sterilitas dan ketersediaan bahan sesuai standar laboratorium.</li>
+                <li>Membimbing ±80 mahasiswa dalam praktikum dan analisis data, serta menilai laporan berdasarkan rubrik penilaian.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="riset" aria-labelledby="riset-title">
+      <div class="rail">
+        <span class="rail-label">Riset</span>
+        <span class="rail-sub">Skripsi &amp; publikasi</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="riset-title">Bukti bahwa saya bisa menyelesaikan satu penelitian dari awal.</h2>
+        <p class="section-intro">Skripsi menjadi proyek terbesar saya: merancang alur kerja mikrobiologi, menjaga kultur tetap murni, dan menguji hipotesis dengan data yang dapat diulang.</p>
+
+        <div class="thesis">
+          <div class="thesis-head">
+            <span class="kicker">Skripsi · Mikrobiologi Terapan</span>
+            <span class="year">2026</span>
+          </div>
+          <h3>Skrining bakteri endofit pelepah kelapa sawit sebagai kandidat agen pupuk hayati</h3>
+          <p>Bakteri endofit diisolasi dari pelepah <i>Elaeis guineensis</i>, dimurnikan, lalu disaring untuk sifat pemacu pertumbuhan tanaman dan aktivitas antagonis terhadap <i>Ganoderma boninense</i> dan <i>Fusarium oxysporum</i>. Hasilnya dirangkum dalam skripsi dan dipublikasikan sebagai abstrak prosiding SEMABIO 11.</p>
+          <div class="flow" aria-label="Alur penelitian skripsi">
+            <div class="step"><span class="step-num">01 · Isolasi</span><span class="step-val">41 isolat</span><span class="step-cap">Pengenceran bertingkat, spread &amp; pour plate</span></div>
+            <div class="step"><span class="step-num">02 · Seleksi</span><span class="step-val">24 isolat</span><span class="step-cap">Nonpatogenik, lolos uji hipersensitivitas</span></div>
+            <div class="step"><span class="step-num">03 · Uji PGP</span><span class="step-val">3 sifat</span><span class="step-cap">Pelarutan fosfat, fiksasi N, produksi IAA</span></div>
+            <div class="step"><span class="step-num">04 · Antagonis</span><span class="step-val">2 patogen</span><span class="step-cap">Dual culture assay</span></div>
+          </div>
+          <div class="methods">
+            <span class="tag">Teknik aseptis</span>
+            <span class="tag">Gram &amp; biokimia</span>
+            <span class="tag">LAF monitoring</span>
+            <span class="tag">SPSS</span>
+            <span class="tag">RStudio</span>
+          </div>
+        </div>
+
+        <div class="projects">
+          <article class="project">
+            <p class="p-date">Apr – Mei 2025</p>
+            <h4>Deteksi molekuler VNN pada ikan bandeng</h4>
+            <p>Ekstraksi DNA/RNA, elektroforesis, spektrofotometri UV-Vis, dan analisis hasil RT-qPCR.</p>
+          </article>
+          <article class="project">
+            <p class="p-date">Jun 2026</p>
+            <h4>Desain primer gen <i>parC</i> secara in silico</h4>
+            <p>Analisis sekuens <i>Shigella flexneri</i> 2a dengan BLAST, perancangan primer spesifik, dan pohon filogenetik.</p>
+          </article>
+          <article class="project">
+            <p class="p-date">Des 2024</p>
+            <h4>Fermentasi tepung telur dengan ragi Moripan</h4>
+            <p>Pengembangan produk, pengamatan karakteristik fermentasi, dan penyusunan laporan penelitian.</p>
+          </article>
+        </div>
+
+        <aside class="award">
+          <p class="a-label">Penghargaan · 2026</p>
+          <h3>Juara 1 Tema B — Call for Paper Palm Oil Research and Innovation</h3>
+          <p>SPIRAL Universitas Indonesia &amp; BPDP · co-author artikel tentang bakteri endofit sebagai agen biokontrol <i>Ganoderma boninense</i>.</p>
+        </aside>
+
+        <div class="pub-list">
+          <div class="pub-item">
+            <span class="pub-year">2026</span>
+            <div class="pub-body">Ubaedilah, N. A., Musa’adah, &amp; Kinasih, I. Potensi bakteri endofit non-patogen dari pelepah daun kelapa sawit sebagai biofertilizer pelarut fosfat dan penghasil IAA. <span class="venue">Prosiding SEMABIO 11 (Abstrak).</span></div>
+          </div>
+          <div class="pub-item">
+            <span class="pub-year">2024</span>
+            <div class="pub-body">Ramadana, M. M., Laila, I., Halim, M. G., Ubaedilah, N. A., &amp; Supriyatna, A. Pengaruh konsentrasi dan jenis gula terhadap minuman fermentasi kulit nanas (Tepache). <span class="venue">Algoritma 3(1), 142–151.</span> <a class="doi" href="https://doi.org/10.62383/algoritma.v3i1.362" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+          <div class="pub-item">
+            <span class="pub-year">2023</span>
+            <div class="pub-body">Ubaedilah, N. A., &amp; Supriyatna, A. Analisis dan penerapan manfaat kandungan senyawa daun miana (<i>Coleus scutellarioides</i>) di Kiaracondong, Kota Bandung. <span class="venue">Jurnal Hippocampus 2(1), 75–82.</span> <a class="doi" href="https://doi.org/10.47767/hippocampus.v2i1.547" target="_blank" rel="noopener">DOI</a></div>
+          </div>
+        </div>
+        <p class="pub-note">Dua publikasi lain (Jucapenbi dan Polygon, 2024) tercantum pada CV. Pemakalah oral SEMABIO 11, Juni 2026.</p>
+      </div>
+    </section>
+
+    <section class="section" id="kredensial" aria-labelledby="kredensial-title">
+      <div class="rail">
+        <span class="rail-label">Kredensial</span>
+        <span class="rail-sub">Sertifikasi &amp; pelatihan</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="kredensial-title">Standar mutu yang dipelajari, bukan hanya disebut.</h2>
+        <p class="section-intro">Sertifikasi yang relevan dengan pengujian laboratorium dan sistem mutu. Pelatihan non-teknis tidak ditampilkan di sini.</p>
+
+        <div class="cred-group">
+          <p class="cred-group-title">Mutu &amp; regulasi laboratorium</p>
+          <div class="cred-row"><div class="cred-name">ISO/IEC 17025:2017 — Manajemen Laboratorium<small>Training certificate</small></div><div class="cred-issuer">Makin Ahli</div><div class="cred-year"><b>Sep 2026</b></div></div>
+          <div class="cred-row"><div class="cred-name">GMP / CPPOB — Cara Produksi Pangan Olahan yang Baik<small>Predikat Sangat Baik · berlaku hingga Sep 2027</small></div><div class="cred-issuer">BSN E-Learning</div><div class="cred-year"><b>Sep 2026</b></div></div>
+          <div class="cred-row"><div class="cred-name">SNI ISO 45001:2018 — Sistem Manajemen K3<small>Predikat Sangat Baik</small></div><div class="cred-issuer">BSN E-Learning</div><div class="cred-year"><b>Sep 2026</b></div></div>
+          <div class="cred-row"><div class="cred-name">SNI ISO 31000:2018 — Manajemen Risiko<small>Predikat Sangat Baik</small></div><div class="cred-issuer">BSN E-Learning</div><div class="cred-year"><b>Sep 2026</b></div></div>
+        </div>
+
+        <div class="cred-group">
+          <p class="cred-group-title">Bahasa</p>
+          <div class="cred-row"><div class="cred-name">TOEFA — Test of English for Academics<small>Skor 504 · berlaku hingga Mei 2028</small></div><div class="cred-issuer">UIN Sunan Gunung Djati Bandung</div><div class="cred-year"><b>Mei 2026</b></div></div>
+        </div>
+
+        <div class="cred-group">
+          <p class="cred-group-title">Pelatihan teknis terpilih</p>
+          <div class="cred-row"><div class="cred-name">Isolasi dan Identifikasi Molekuler DNA Bakteri dan Khamir</div><div class="cred-issuer">Microbiol Indonesia</div><div class="cred-year"><b>Des 2026</b></div></div>
+          <div class="cred-row"><div class="cred-name">Immunology and Immunoassay for Basic Research</div><div class="cred-issuer">Universitas Airlangga</div><div class="cred-year"><b>Okt 2026</b></div></div>
+          <div class="cred-row"><div class="cred-name">Analytical Testing &amp; Regulatory Considerations for Stem Cell and Gene Therapy</div><div class="cred-issuer">Pelatihan profesional</div><div class="cred-year"><b>Okt 2026</b></div></div>
+        </div>
+        <p class="cred-note">Salinan sertifikat tersedia atas permintaan. Nomor registrasi dan masa berlaku dapat diverifikasi pada dokumen asli.</p>
+
+        <div class="doc-preview">
+          <p class="doc-preview-head"><span>Pratinjau sertifikat</span><span>Klik untuk membuka</span></p>
+          <div class="doc-grid">
+            <button class="doc-card" type="button" data-doc="assets/sertifikat/iso-17025.jpg" data-caption="ISO/IEC 17025:2017 — Manajemen Laboratorium. Makin Ahli, September 2026.">
+              <img src="assets/sertifikat/iso-17025.jpg" alt="Pratinjau sertifikat ISO/IEC 17025:2017" loading="lazy">
+              <span class="doc-name">ISO/IEC 17025:2017</span>
+              <span class="doc-meta">Makin Ahli · Sep 2026</span>
+            </button>
+            <button class="doc-card" type="button" data-doc="assets/sertifikat/gmp.jpg" data-caption="GMP/CPPOB — Cara Produksi Pangan Olahan yang Baik. BSN E-Learning, predikat Sangat Baik, September 2026.">
+              <img src="assets/sertifikat/gmp.jpg" alt="Pratinjau sertifikat GMP CPPOB" loading="lazy">
+              <span class="doc-name">GMP / CPPOB</span>
+              <span class="doc-meta">BSN E-Learning · Sep 2026</span>
+            </button>
+            <button class="doc-card" type="button" data-doc="assets/sertifikat/iso-45001.jpg" data-caption="SNI ISO 45001:2018 — Sistem Manajemen Keselamatan dan Kesehatan Kerja. BSN E-Learning, September 2026.">
+              <img src="assets/sertifikat/iso-45001.jpg" alt="Pratinjau sertifikat SNI ISO 45001:2018" loading="lazy">
+              <span class="doc-name">SNI ISO 45001:2018</span>
+              <span class="doc-meta">BSN E-Learning · Sep 2026</span>
+            </button>
+            <button class="doc-card" type="button" data-doc="assets/sertifikat/iso-31000.jpg" data-caption="SNI ISO 31000:2018 — Manajemen Risiko. BSN E-Learning, September 2026.">
+              <img src="assets/sertifikat/iso-31000.jpg" alt="Pratinjau sertifikat SNI ISO 31000:2018" loading="lazy">
+              <span class="doc-name">SNI ISO 31000:2018</span>
+              <span class="doc-meta">BSN E-Learning · Sep 2026</span>
+            </button>
+            <button class="doc-card" type="button" data-doc="assets/sertifikat/microbid.jpg" data-caption="Isolasi dan Identifikasi Molekuler DNA Bakteri dan Khamir. Microbiol Indonesia, Desember 2026.">
+              <img src="assets/sertifikat/microbid.jpg" alt="Pratinjau sertifikat Microbiol Indonesia" loading="lazy">
+              <span class="doc-name">Molekuler DNA &amp; Khamir</span>
+              <span class="doc-meta">Microbiol.id · Des 2026</span>
+            </button>
+          </div>
+          <p class="doc-note">Pratinjau diperkecil dari dokumen asli. Nomor registrasi lengkap dan berkas PDF tersedia atas permintaan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="organisasi" aria-labelledby="organisasi-title">
+      <div class="rail">
+        <span class="rail-label">Organisasi</span>
+        <span class="rail-sub">Kepemimpinan</span>
+      </div>
+      <div class="sec-content">
+        <h2 id="organisasi-title">Koordinasi orang, bukan hanya alat.</h2>
+        <div class="orgs">
+          <div class="org-card">
+            <p class="when">Jan – Des 2025 · Ketua Umum</p>
+            <h3>BSO Sativa — Satuan Kreativitas Mahasiswa</h3>
+            <p>Memimpin perencanaan, pelaksanaan, dan evaluasi program kerja; mengoordinasikan tim internal serta menjaga keberlangsungan kegiatan organisasi.</p>
+          </div>
+          <div class="org-card">
+            <p class="when">Jul – Agu 2025 · Sekretaris</p>
+            <h3>KKN 50 — Desa Gandamekar</h3>
+            <p>Mengelola administrasi dan dokumentasi kelompok, serta menjadi narasumber workshop eco-enzyme dan edukasi pengelolaan limbah organik bagi masyarakat.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-block" id="kontak" aria-labelledby="kontak-title">
+      <div>
+        <p class="contact-head">Kontak · Terbuka untuk diskusi</p>
+        <p class="email-line" id="kontak-title"><a href="mailto:najmiazaliaulh@gmail.com">najmiazaliaulh@gmail.com</a></p>
+        <p class="phone">+62 895-3595-8928-3 · Bandung, Indonesia</p>
+        <div class="contact-links">
+          <button class="copy-btn" type="button" data-copy="najmiazaliaulh@gmail.com">Salin email</button>
+          <a class="btn ghost" href="https://www.linkedin.com/in/najmiazaliaubaedilah" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+      <div class="contact-side">
+        <p>Untuk lamaran kerja, CV lengkap dalam format PDF tersedia di tombol di bawah. Sertifikat dan dokumen pendukung dapat dikirim atas permintaan.</p>
+        <a class="btn" href="assets/CV_Najmi_Azalia_Ubaedilah.pdf">Unduh CV · PDF</a>
+      </div>
+      <div class="foot">
+        <span>Najmi Azalia Ubaedilah · Portofolio 2026</span>
+        <span>Dokumen diperbarui Desember 2026</span>
+        <a href="#top" style="text-decoration:none;color:var(--muted)">Kembali ke atas ↑</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<dialog class="doc-dialog" id="doc-dialog">
+  <div class="doc-bar">
+    <p>Sertifikat · dokumen asli</p>
+    <button class="doc-close" type="button" data-doc-close>Tutup</button>
+  </div>
+  <img id="doc-dialog-img" src="assets/sertifikat/iso-17025.jpg" alt="" hidden>
+  <p class="doc-dialog-cap" id="doc-dialog-cap"></p>
+</dialog>
+
+<script>
+  (function () {
+    var dlg = document.getElementById('doc-dialog');
+    var dlgImg = document.getElementById('doc-dialog-img');
+    var dlgCap = document.getElementById('doc-dialog-cap');
+    if (dlg && dlgImg && dlgCap) {
+      document.querySelectorAll('[data-doc]').forEach(function (card) {
+        card.addEventListener('click', function () {
+          dlgImg.src = card.getAttribute('data-doc');
+          dlgImg.alt = card.querySelector('img') ? card.querySelector('img').alt : 'Sertifikat';
+          dlgCap.textContent = card.getAttribute('data-caption') || '';
+          dlgImg.hidden = false;
+          if (typeof dlg.showModal === 'function') dlg.showModal();
+        });
+      });
+      var closeBtn = dlg.querySelector('[data-doc-close]');
+      if (closeBtn) closeBtn.addEventListener('click', function () { dlg.close(); });
+    }
+
+    var buttons = document.querySelectorAll('[data-copy]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var text = btn.getAttribute('data-copy') || '';
+        var done = function () {
+          var original = btn.textContent;
+          btn.textContent = 'Email disalin';
+          setTimeout(function () { btn.textContent = original; }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(text).then(done).catch(function () { fallback(text, btn); });
+        } else {
+          fallback(text, btn);
+        }
+      });
+    });
+    function fallback(text, btn) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'absolute';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        var ok = false;
+        try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+        document.body.removeChild(ta);
+        if (ok) {
+          btn.textContent = 'Email disalin';
+          setTimeout(function () { btn.textContent = 'Salin email'; }, 1800);
+        } else {
+          btn.textContent = text;
+        }
+      } catch (e) {
+        btn.textContent = text;
+      }
+    }
+  })();
+</script>
+
+</body>
+</html>
